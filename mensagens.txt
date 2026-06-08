@@ -1,0 +1,144 @@
+--------------------------------------
+DATA: 19/03/2026 20:42:14
+NOME: william alves
+EMAIL: william_nar@hotmail.com
+MENSAGEM: testando
+STATUS: Respondido
+--------------------------------------
+
+--------------------------------------
+DATA: 19/03/2026 20:42:27
+NOME: william alves
+EMAIL: william_nar@hotmail.com
+MENSAGEM: tteste2
+STATUS: Respondido
+--------------------------------------
+
+--------------------------------------
+DATA: 19/03/2026 20:42:40
+NOME: Danillo
+EMAIL: william_nar@hotmail.com
+MENSAGEM: testando3
+STATUS: Respondido
+--------------------------------------
+
+--------------------------------------
+DATA: 19/03/2026 20:44:12
+NOME: Danillo
+EMAIL: william_nar@hotmail.com
+MENSAGEM: testando3
+STATUS: Respondido
+--------------------------------------
+
+--------------------------------------
+DATA: 19/03/2026 20:44:34
+NOME: Danillo
+EMAIL: william_nar@hotmail.com
+MENSAGEM: testando3
+STATUS: Respondido
+--------------------------------------
+
+--------------------------------------
+DATA: 19/03/2026 20:47:21
+NOME: Danillo
+EMAIL: william_nar@hotmail.com
+MENSAGEM: testando3
+STATUS: Respondido
+--------------------------------------
+
+--------------------------------------
+DATA: 19/03/2026 20:47:27
+NOME: Danillo
+EMAIL: william_nar@hotmail.com
+MENSAGEM: testando3
+STATUS: Respondido
+--------------------------------------
+
+--------------------------------------
+DATA: 19/03/2026 20:48:36
+NOME: william alves
+EMAIL: william_nar@hotmail.com
+MENSAGEM: testando
+STATUS: Respondido
+--------------------------------------
+
+--------------------------------------
+DATA: 19/03/2026 20:50:10
+NOME: Danillo
+EMAIL: william_nar@hotmail.com
+MENSAGEM: teste
+STATUS: Respondido
+--------------------------------------
+
+--------------------------------------
+DATA: 19/03/2026 20:52:59
+NOME: william alves
+EMAIL: william_nar@hotmail.com
+MENSAGEM: teste1
+STATUS: Respondido
+--------------------------------------
+
+--------------------------------------
+DATA: 19/03/2026 20:54:59
+NOME: william alves
+EMAIL: william_nar@hotmail.com
+MENSAGEM: ww
+STATUS: Respondido
+--------------------------------------
+
+--------------------------------------
+DATA: 19/03/2026 20:56:42
+NOME: william alves
+EMAIL: william_nar@hotmail.com
+MENSAGEM: ssdssss
+STATUS: Respondido
+--------------------------------------
+
+--------------------------------------
+DATA: 19/03/2026 21:02:33
+NOME: matheus
+EMAIL: william_nar@hotmail.com
+MENSAGEM: teste
+STATUS: Respondido
+--------------------------------------
+
+--------------------------------------
+DATA: 19/03/2026 21:02:59
+NOME: william alves
+EMAIL: teste@teste.com
+MENSAGEM: teste
+STATUS: Respondido
+--------------------------------------
+
+--------------------------------------
+DATA: 19/03/2026 21:04:53
+NOME: william alves
+EMAIL: william_nar@hotmail.com
+MENSAGEM: teste1
+STATUS: Respondido
+--------------------------------------
+
+--------------------------------------
+DATA: 19/03/2026 21:05:03
+NOME: Danillo
+EMAIL: william_nar@hotmail.com
+MENSAGEM: teste2
+STATUS: Respondido
+--------------------------------------
+
+--------------------------------------
+DATA: 19/03/2026 21:05:12
+NOME: maryana
+EMAIL: william_nar@hotmail.com
+MENSAGEM: teste3
+STATUS: Respondido
+--------------------------------------
+
+--------------------------------------
+DATA: 23/03/2026 13:19:32
+NOME: william alves
+EMAIL: william_nar@hotmail.com
+MENSAGEM: teste
+STATUS: Respondido
+--------------------------------------
+

@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Skill Dev | Technology Solutions</title>
+
+    <link rel="icon" type="image/png" href="img/logoNova.png">
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <header id="header">
+    <div class="container nav">
+
+        <div class="logo">
+            <img src="img/logoNova.png" alt="Logo da Skill Dev">
+        </div>
+
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="nav-menu" id="nav-menu">
+
+            <ul class="nav-links">
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#contato">Contato</a></li>
+                <li><a href="#localizacao">Localização</a></li>
+            </ul>
+
+            <div class="mobile-actions">
+
+                <a href="#contato" class="menu-cta">
+                    Falar com especialista
+                </a>
+
+                <div id="visitante-box">
+                    <a href="login.html" class="login">
+                        Fazer Login
+                    </a>
+                </div>
+
+                <div id="usuario-box" style="display: none;">
+                    <span id="nome-usuario"></span>
+
+                    <a href="#"
+                       onclick="deslogar()"
+                       class="login sair-btn">
+                        Sair
+                    </a>
+                </div>
+
+            </div>
+
+        </nav>
+
+    </div>
+</header>
+
+    <section class="hero">
+        <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide slide1">
+                    <div class="hero-content">
+                        <h1>Software sob medida que <span class="destaque">impulsiona</span> seu negócio.</h1>
+                        <p>Desenvolvemos soluções web e mobile robustas, da estratégia à implementação, para empresas que não podem parar.</p>
+                        <div class="hero-buttons">
+                            <a href="#contato" class="btn-primary btn-glass">Agende uma consulta</a>
+                            <a href="#servicos" class="btn-secondary btn-glass">Nossos Serviços</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide slide2">
+                    <div class="hero-content">
+                        <h1>Tecnologia que <span class="destaque">transforma</span> seu negócio</h1>
+                        <p>A Skill Dev desenvolve sistemas, aplicações e soluções digitais modernas para inovar e escalar.</p>
+                        <div class="hero-buttons">
+                            <a href="#contato" class="btn-primary btn-glass">Agende uma consulta</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide slide3">
+                    <div class="hero-content">
+                        <h1>Soluções <span class="destaque">Robustas</span> e Escaláveis</h1>
+                        <p>Do design à nuvem, cuidamos de toda a sua jornada digital com especialistas dedicados.</p>
+                        <div class="hero-buttons">
+                            <a href="#servicos" class="btn-primary btn-glass">Ver Portfólio</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide slide4">
+                    <div class="hero-content">
+                        <h1>JACI - Proteção que <span class="destaque">abraça</span></h1>
+                        <p>Um aplicativo criado para defender, apoiar e empoderar mulheres em situações de risco — com ferramentas rápidas, discretas e uma rede de cuidado ao seu redor.</p>
+                        <div class="hero-buttons">
+                            <a href="jaci.html" class="btn-primary btn-glass">Conheça o nosso projeto</a>
+                            <a href="#servicos" class="btn-secondary btn-glass">Mais projetos</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-pagination hero-pagination"></div>
+        </div>
+    </section>
+
+    
+
+
+    <section id="sobre">
+
+        <div class="container">
+
+            <h2 data-aos="fade-up">Sobre a <span class="destaque">Skill Dev</span></h2>
+
+            <p class="center-text" data-aos="fade-up" data-aos-delay="200">
+                Somos uma startup especializada em desenvolvimento de software, automação de processos e soluções em nuvem.
+                Nosso objetivo é ajudar empresas a crescer utilizando tecnologia moderna e escalável.
+            </p>
+
+            <div class="features">
+
+                <div class="feature" data-aos="fade-up" data-aos-delay="300">
+                    <h3>🚀 Inovação</h3>
+                    <p>Tecnologias modernas e metodologias ágeis.</p>
+                </div>
+
+                <div class="feature" data-aos="fade-up" data-aos-delay="400">
+                    <h3>🔒 Segurança</h3>
+                    <p>Infraestrutura protegida e confiável.</p>
+                </div>
+
+                <div class="feature" data-aos="fade-up" data-aos-delay="500">
+                    <h3>☁ Cloud</h3>
+                    <p>Soluções integradas com AWS e Google Cloud.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section id="equipe">
+
+        <div class="team-container">
+
+            <h2 data-aos="fade-up">Nossa <span class="destaque">Equipe</span></h2>
+
+            <div class="swiper teamSwiper">
+                <div class="swiper-wrapper">
+                        
+                    <div class="swiper-slide team-slide">
+                        <img src="img/integrantesSkillDev/20260316_142842.jpg" alt="Integrante 1">
+                        <div class="team-caption">Isabella Ornelas</div>
+                        <div class="team-role">DBA</div>
+                        <div class="team-social">
+                                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+                                    <i class="fa-brands fa-instagram"></i>
+                                </a>
+                                <a href="https://www.linkedin.com/in/isabella-ornelas-ab14b43aa/" target="_blank" rel="noopener noreferrer">
+                                    <i class="fa-brands fa-linkedin"></i>
+                                </a>
+                                <a href="https://github.com/" target="_blank" rel="noopener noreferrer">
+                                    <i class="fa-brands fa-github"></i>
+                                </a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide team-slide">
+                        <img src="img/integrantesSkillDev/20260316_143015.jpg" alt="Integrante 2">
+                        <div class="team-caption">Yasmin Paz</div>
+                        <div class="team-role">DBA</div>
+                        <div class="team-social">
+                            <a href="https://www.instagram.com/yasminpazsantos?igsh=cG1yZGY5OGhzcXEy" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/yasmin-paz-3b58533a9/" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-linkedin"></i>
+                            </a>
+                            <a href="https://github.com/" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide team-slide">
+                        <img src="img/integrantesSkillDev/20260316_143114.jpg" alt="Integrante 3">
+                        <div class="team-caption">Maryana</div>
+                        <div class="team-role">Gerente de Projetos e Analista</div>
+                        <div class="team-social">
+                            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-linkedin"></i>
+                            </a>
+                            <a href="https://github.com/" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide team-slide">
+                        <img src="img/integrantesSkillDev/20260316_143153.jpg" alt="Integrante 4">
+                        <div class="team-caption">Isabelly Paz</div>
+                        <div class="team-role">DBA</div>
+                        <div class="team-social">
+                            <a href="https://www.instagram.com/isabellypazsantos?igsh=bnB0d25qaHp0aW9i" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/isabelly-paz-6581aa413/" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-linkedin"></i>
+                            </a>
+                            <a href="https://github.com/" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide team-slide">
+                        <img src="img/integrantesSkillDev/20260316_143235.jpg" alt="Integrante 5">
+                        <div class="team-caption">Heitor Vasconcelos</div>
+                        <div class="team-role">Designer UI/UX e Analista</div>
+                            <div class="team-social">
+                                <a href="https://www.instagram.com/heitor_vs08?igsh=cjk2Z2piNWc1aTRh" target="_blank" rel="noopener noreferrer">
+                                    <i class="fa-brands fa-instagram"></i>
+                                </a>
+                                <a href="https://www.linkedin.com/in/heitor-vasconcelos-souza-aaa27739b/" target="_blank" rel="noopener noreferrer">
+                                    <i class="fa-brands fa-linkedin"></i>
+                                </a>
+                                <a href="https://github.com/" target="_blank" rel="noopener noreferrer">
+                                    <i class="fa-brands fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    <div class="swiper-slide team-slide">
+                        <img src="img/integrantesSkillDev/20260316_143310.jpg" alt="Integrante 6">
+                        <div class="team-caption">Danillo Pavan</div>
+                        <div class="team-role">Desenvolvedor Back-end</div>
+                        <div class="team-social">
+                            <a href="https://www.instagram.com/danillocbp?igsh=dDE4cmcxMmo3NW0%3D" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-linkedin"></i>
+                            </a>
+                            <a href="https://github.com/" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide team-slide">
+                        <img src="img/integrantesSkillDev/20260316_143335.jpg" alt="Integrante 7">
+                        <div class="team-caption">Matheus Ferreira</div>
+                        <div class="team-role">Desenvolvedor Back-end</div>     
+                        <div class="team-social">
+                            <a href="https://www.instagram.com/maatheeusfs_?igsh=MXFrZXh3M2xmdGlpZw%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-linkedin"></i>
+                            </a>
+                            <a href="https://github.com/" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide team-slide">
+                        <img src="img/integrantesSkillDev/20260316_143352.jpg" alt="Integrante 8">
+                        <div class="team-caption">William Alves</div>
+                        <div class="team-role">Desenvolvedor Front-end</div>
+                        <div class="team-social">
+                            <a href="https://www.instagram.com/will_alves_sfc/" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/williamalvessouza/" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-linkedin"></i>
+                            </a>
+                            <a href="https://github.com/WillAlves11" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide team-slide">
+                        <img src="img/integrantesSkillDev/20260316_143543.jpg" alt="Integrante 9">
+                        <div class="team-caption">Thayna</div>
+                        <div class="team-role">Desenvolvedora Front-end</div>
+                        <div class="team-social">
+                            <a href="https://www.instagram.com/thayzinha.yi?igsh=YjMyNHI5aDdtbWU2" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/thaynalimadealmeida/" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-linkedin"></i>
+                            </a>
+                            <a href="https://github.com/" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-button-prev team-swiper-button-prev"></div>
+                <div class="swiper-button-next team-swiper-button-next"></div>
+                
+            </div>
+                
+            <div class="swiper-pagination team-swiper-pagination"></div>
+            
+
+        </div>
+
+    </section>
+
+
+    <section id="servicos" class="dark">
+
+        <div class="container">
+
+            <h2 data-aos="fade-up"> <span class="destaque">Soluções</span> Tecnológicas</h2>
+
+            <div class="services">
+
+                <div class="service" data-aos="fade-right" data-aos-delay="200">
+                    <h3>💻 Desenvolvimento de Software</h3>
+                    <p>Criação de plataformas e sistemas personalizados para empresas.</p>
+                </div>
+
+                <div class="service" data-aos="fade-right" data-aos-delay="300">
+                    <h3>📊 Dados e IA</h3>
+                    <p>Análise de dados, inteligência artificial, dashboards modernas e escalável em nuvem.</p>
+                </div>
+
+                <div class="service" data-aos="fade-right" data-aos-delay="400">
+                    <h3>🔐 Segurança Digital</h3>
+                    <p>Proteção contra ataques e vulnerabilidades.</p>
+                </div>
+
+                <div class="service" data-aos="fade-right" data-aos-delay="500">
+                    <h3>🧠 Consultoria de TI</h3>
+                    <p>Estratégia tecnológica para crescimento empresarial.</p>
+                </div>
+
+                <div class="service" data-aos="fade-right" data-aos-delay="500">
+                    <h3>🎨 Design e Experiência do Usuário (UX/UI)</h3>
+                    <p>Design e identidade visual, prototipagem e otimização de experiência do usuário.</p>
+                </div>
+
+                <div class="service" data-aos="fade-right" data-aos-delay="500">
+                    <h3>🤖 Automação</h3>
+                    <p>Integrações, bots e tarefas automáticas..</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+       <section id="parceiros" class="parceiros-section">
+
+            <div class="container">
+
+                <h2 data-aos="fade-up">Empresas <span class="destaque">Parceiras</span></h2>
+
+                    <p class="parceiros-subtitle" data-aos="fade-up" data-aos-delay="100">
+                    Construindo confiança com empresas líderes do mercado.
+                    </p>
+
+                <div class="parceiros-grid">
+
+                    <div class="parceiros-logo" data-aos="fade-up" data-aos-delay="200">
+                    <img src="img/logoAuvox.png" alt="Auvox">
+                    </div>
+
+                <div class="parceiros-logo" data-aos="fade-up" data-aos-delay="300">
+                <img src="img/logotomiaSlogan.png" alt="Red Hat">
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="testimonials dark">
+
+        <div class="container">
+
+            <h2 data-aos="fade-up">Depoimentos</h2>
+
+            <div class="testimonial-grid">
+
+                <div class="testimonial" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="img/logoML.png" alt="Logo do Mercado Livre" class="testimonial-logo">
+                    <div class="testimonial-content">
+                        <p>"A Skill Dev revolucionou nossa infraestrutura digital."</p>
+                        <span>  <main>Mercado Livre Brasil</main></span>
+                    </div>
+                </div>
+
+                <div class="testimonial" data-aos="zoom-in" data-aos-delay="400">
+                    <img src="img/amazon.jpg" alt="Logo da Digital Hub" class="testimonial-logo">
+                    <div class="testimonial-content">
+                        <p>"Equipe extremamente profissional e inovadora."</p>
+                        <span>Amazon Brasil</span>
+                    </div>
+                </div>
+
+                    <div class="testimonial" data-aos="zoom-in" data-aos-delay="400">
+                        <img src="img/c6-bank.png" alt="Logo da Digital Hub" class="testimonial-logo">
+                        <div class="testimonial-content">
+                        <p>"Parabéns pela visão arrojada e pelo empenho em entregar tecnologia de ponta que simplifica a vida dos usuários. Vamos juntos evoluindo a jornada digital!"</p>
+                        <span>C6 Bank</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section id="projetos">
+
+        <div class="container">
+
+            <h2 data-aos="fade-up">Resultados</h2>
+
+            <div class="cases">
+
+                <div class="case" data-aos="flip-left" data-aos-delay="200">
+                    <img src="img/c6-bank.png" alt="Logo da Digital Hub" class="testimonial-logo" style="max-width: 150px; margin-bottom: 20px;">
+                    <h3>Projeto C6Bank</h3>
+                    <p>Aumento de 84% na automação de processos de empréstimos, reduzindo o tempo de aprovação de 50 horas para menos de 7 horas.</p>
+                </div>
+
+                <div class="case" data-aos="flip-left" data-aos-delay="400">
+                    <img src="img/logoML.png" alt="Logo da Digital Hub" class="testimonial-logo" style="max-width: 150px; margin-bottom: 20px;">
+                    <h3>Projeto Mercado Livre</h3>
+                    <p>Redução de 35% no tempo de triagem manual dentro dos centros de distribuição.</p>
+                </div>
+
+                <div class="case" data-aos="flip-left" data-aos-delay="600">
+                    <img src="img/amazon.jpg" alt="Logo da Digital Hub" class="testimonial-logo" style="max-width: 150px; margin-bottom: 20px;">
+                    <h3>Aplicativo Amazon</h3>
+                    <p>Redução de 25% nos Custos Operacionais usando otimização de banco de dados e uso de instâncias spot na AWS.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="contato">
+
+        <div class="container">
+
+            <h2 data-aos="fade-up">Entre em contato</h2>
+
+            <form action="contato.php" method="POST" class="contact-form" data-aos="fade-up" data-aos-delay="300">
+                <input type="text" name="nome" placeholder="Nome">
+                <input type="email" name="email" placeholder="Email">
+                <input type="text" placeholder="Assunto">
+                <textarea name="mensagem" placeholder="Mensagem"></textarea>
+                <button type="submit">Enviar mensagem</button>
+            </form>
+        </div>
+    </section>
+
+   <section id="localizacao" class="location-section">
+
+    <h2>Onde Estamos</h2>
+    <p class="center-text">Encontre a Skill Dev no maior centro empresarial de São Paulo.</p>
+
+    <div class="location-content">
+
+        <div class="location-info">
+            <h3>Skill Dev</h3>
+            <br>
+            <p>📍 <strong>Endereço:Av. Pres. Juscelino Kubitschek, 1909 - Vila Olímpia</strong><br>
+                <br>
+               São Paulo Corporate Towers 
+            <br>
+            🏢 Torre A<br>
+            ⬆️ 11º Andar<br>
+            🚪 Sala 7<br>
+            📍 São Paulo - SP</p>
+
+            <a href="https://www.google.com/maps/place/S%C3%A3o+Paulo+Corporate+Towers"
+               target="_blank"
+               class="btn-maps">
+               📍 Abrir no Google Maps
+            </a>
+        </div>
+
+        <div class="location-map">
+            <iframe 
+                src="https://www.google.com/maps?q=-23.5916207,-46.6879954&z=15&output=embed">
+            </iframe>
+        </div>
+
+    </div>
+
+    <div class="transport-wrapper">
+
+    <p class="transport-title">
+        Escolha como deseja chegar até nós:
+    </p>
+
+    <div class="transport-bar">
+
+        <div class="transport-options">
+            <button onclick="abrirRota('driving', this)" title="Rota de Carro">
+                <i class="fa-solid fa-car"></i>
+            </button>
+
+            <button onclick="abrirRota('walking', this)" title="Rota a Pé">
+                <i class="fa-solid fa-person-walking"></i>
+            </button>
+
+            <button onclick="abrirRota('transit', this)" title="Rota de Transporte Público">
+                <i class="fa-solid fa-bus"></i>
+            </button>
+        </div>
+        </div>
+    </div>
+
+</section>
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-col">
+            <h3>Skill Dev</h3>
+            <p>
+                Transformando ideias em soluções digitais modernas e eficientes.
+            </p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Links</h4>
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#equipe">Equipe</a></li>
+                <li><a href="#contato">Contato</a></li>
+                <li><a href="#localizacao">Localização</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Contato</h4>
+            <p>📍 São Paulo - SP</p>
+            <p>📧 contato@skilldev.com</p>
+            <p>📞 (11) 955987-1030</p>
+        </div>
+
+
+        <div class="footer-col">
+            <h4>Redes Sociais</h4>
+            <div class="footer-social">
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#"><i class="fa-brands fa-github"></i></a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © 2026 Skill Dev — Todos os direitos reservados
+    </div>
+
+</footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+
+        <a class="whatsapp-flutuante" href="https://wa.me/5511961161001" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+             <span>Falar com Especialista</span>
+        </a>
+</body>
+
+</html>

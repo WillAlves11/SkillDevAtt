@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Skill Dev | Login</title>
+
+<link rel="stylesheet" href="login.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body>
+ 
+    <div class="box"> 
+        <div class="login">
+            <div class="loginbox">
+            <h2 id="tituloAutenticacao">
+            <i class="fa-solid fa-right-to-bracket"></i>
+            Login
+            </h2>
+    
+            <input type="text" id="campoUsuario" placeholder="Digite seu usuário">
+            <input type="password" id="campoSenha" placeholder="Digite sua senha">
+    
+            <input type="submit" id="botaoAcao" value="Entrar" onclick="executarAcao()">
+    
+            <div class="grupo">
+                <a href="#" id="linkEsqueceu">Esqueceu sua senha?</a>
+                <a href="#" id="linkAlternar" onclick="alternarTela()">Criar conta</a>
+            </div>
+        </div>
+
+    <div class="botaovoltar">
+        <a href="index.html"><h3>
+            <i class="fa-solid fa-rotate-left"></i>
+            Voltar
+        </h3></a>
+    </div>
+    <script>
+   
+    let modoCadastro = false;
+
+    function alternarTela() {
+        modoCadastro = !modoCadastro;
+        const titulo = document.getElementById('tituloAutenticacao');
+        const botao = document.getElementById('botaoAcao');
+        const link = document.getElementById('linkAlternar');
+        const esqueceu = document.getElementById('linkEsqueceu');
+
+        if (modoCadastro) {
+            titulo.innerHTML = '<i class="fa-solid fa-user-plus"></i> Cadastro';
+            botao.value = "Salvar Cadastro";
+            link.innerText = "Já tenho conta (Login)";
+            esqueceu.style.display = "none"; 
+        } else {
+            titulo.innerHTML = '<i class="fa-solid fa-right-to-bracket"></i> Login';
+            botao.value = "Entrar";
+            link.innerText = "Criar conta";
+            esqueceu.style.display = "inline";
+        }
+    }
+
+    function executarAcao() {
+        const user = document.getElementById('campoUsuario').value;
+        const pass = document.getElementById('campoSenha').value;
+
+        if (user === "" || pass === "") {
+            alert("Preencha todos os campos!");
+            return;
+        }
+
+        if (modoCadastro) {
+           
+            localStorage.setItem('usuarioTCC', user);
+            localStorage.setItem('senhaTCC', pass);
+            alert("Usuário " + user + " cadastrado com sucesso!");
+            alternarTela();
+        } else {
+            
+            const userSalvo = localStorage.getItem('usuarioTCC');
+            const senhaSalva = localStorage.getItem('senhaTCC');
+
+  if (user === userSalvo && pass === senhaSalva) {
+        localStorage.setItem('estaLogado', 'true');
+        alert("Bem-vindo, " + user + "!");
+        setTimeout(function() {
+        window.location.href = "index.html";
+        }, 500);
+
+            } else {
+                alert("Usuário ou senha incorretos!");
+            }
+        }
+
+    }
+    
+    </script>
+</body>
+</html>

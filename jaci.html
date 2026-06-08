@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="JACI — aplicativo de proteção e apoio para mulheres em situação de risco. Segurança, comunidade e tecnologia a seu favor." />
+  <title>JACI — Proteção que abraça</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="jaci.css" />
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="header">
+    <nav class="nav container">
+      <a href="#" class="logo">
+        <span class="logo-icon">✦</span>
+        <span>JACI</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-overlay" aria-hidden="true"></div>
+      <ul class="nav-links" id="nav-menu">
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#paginas">Páginas</a></li>
+        <li><a href="#recursos">Recursos</a></li>
+        <li><a href="#como-funciona">Como funciona</a></li>
+        <li><a href="https://seu-site-principal.com" class="btn-nav" target="_blank" rel="noopener">Baixar o app</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio" data-scroll-section>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-badge reveal">Proteção com carinho · Tecnologia com propósito</p>
+          <h1 class="hero-title reveal">
+            Você nunca está
+            <em>sozinha</em>
+          </h1>
+          <p class="hero-desc reveal">
+            O <strong>JACI</strong> é um aplicativo criado para defender, apoiar e empoderar mulheres em situações de risco — com ferramentas rápidas, discretas e uma rede de cuidado ao seu redor.
+          </p>
+          <div class="hero-actions reveal">
+            <a href="https://seu-site-principal.com" class="btn btn-primary" target="_blank" rel="noopener">
+              Baixe já o app
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#paginas" class="btn btn-ghost">Conhecer o app</a>
+          </div>
+          <div class="hero-stats reveal">
+            <div class="stat">
+              <span class="stat-num" data-count="13">0</span>
+              <span class="stat-label">Telas dedicadas</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num" data-count="24">0</span>
+              <span class="stat-label">Horas de proteção</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num" data-count="100">0</span>
+              <span class="stat-label">% foco em você</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="hero-phone">
+            <div class="hero-phone-glow"></div>
+            <div class="hero-phone-frame parallax" data-speed="0.1">
+              <img
+                src="assets/screens/04-inicio.png"
+                alt="Tela inicial do app JACI — Você não está sozinha"
+                width="300"
+                height="600"
+                fetchpriority="high"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-hint">
+        <span>Role para explorar</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <section class="section sobre" id="sobre" data-scroll-section>
+      <div class="section-line"></div>
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">Nossa missão</span>
+          <h2>Proteção que respeita, acolhe e <em>age</em></h2>
+          <p>O JACI nasceu da necessidade real de mulheres que precisam de respostas rápidas, discretas e confiáveis. Cada detalhe foi pensado para ser intuitivo em momentos de tensão — sem complicação, sem julgamento.</p>
+        </div>
+        <div class="pillars">
+          <article class="pillar-card reveal reveal-scale" style="--i: 0">
+            <div class="pillar-icon">🌷</div>
+            <h3>Empoderamento</h3>
+            <p>Ferramentas que devolvem autonomia e confiança para você tomar decisões em qualquer situação.</p>
+          </article>
+          <article class="pillar-card reveal reveal-scale" style="--i: 1">
+            <div class="pillar-icon">🤝</div>
+            <h3>Rede de cuidado</h3>
+            <p>Contatos de confiança, comunidade e alertas que conectam quem precisa de ajuda com quem pode oferecer.</p>
+          </article>
+          <article class="pillar-card reveal reveal-scale" style="--i: 2">
+            <div class="pillar-icon">⚡</div>
+            <h3>Resposta imediata</h3>
+            <p>SOS, localização e rotas seguras acessíveis em segundos — porque cada instante importa.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section paginas" id="paginas" data-scroll-section>
+      <div class="section-line"></div>
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">Dentro do app</span>
+          <h2>Conheça as <em>13 telas</em> do JACI</h2>
+          <p>Cada tela foi desenhada com um propósito claro: proteger, informar e conectar — de forma bonita, acessível e humana.</p>
+        </div>
+        <div class="pages-carousel">
+          <article class="page-card reveal" style="--i: 0">
+            <div class="page-num">01</div>
+            <figure class="page-screen">
+              <img src="assets/screens/01-login.png" alt="Tela de Login do JACI" loading="lazy" width="280" height="560" />
+            </figure>
+            <div class="page-info">
+              <h3>Login</h3>
+              <p>Acesso seguro com e-mail e senha para entrar no seu espaço de proteção.</p>
+              <ul class="page-features">
+                <li>Login com e-mail</li>
+                <li>Link para cadastro</li>
+                <li>Visual acolhedor</li>
+              </ul>
+            </div>
+          </article>
+          <article class="page-card reveal" style="--i: 1">
+            <div class="page-num">02</div>
+            <figure class="page-screen">
+              <img src="assets/screens/02-cadastro.png" alt="Tela de Cadastro do JACI" loading="lazy" width="280" height="560" />
+            </figure>
+            <div class="page-info">
+              <h3>Cadastro</h3>
+              <p>Criação de conta com nome completo, e-mail e senha para começar a usar o app.</p>
+              <ul class="page-features">
+                <li>Nome completo</li>
+                <li>E-mail e senha</li>
+                <li>Link para login</li>
+              </ul>
+            </div>
+          </article>
+          <article class="page-card reveal" style="--i: 2">
+            <div class="page-num">03</div>
+            <figure class="page-screen">
+              <img src="assets/screens/03-criar-pin.png" alt="Tela de Criar PIN do JACI" loading="lazy" width="280" height="560" />
+            </figure>
+            <div class="page-info">
+              <h3>Criar PIN</h3>
+              <p>Defina um PIN de 4 dígitos para proteger áreas sensíveis do aplicativo.</p>
+              <ul class="page-features">
+                <li>PIN de 4 dígitos</li>
+                <li>Confirmação de PIN</li>
+                <li>Segurança extra</li>
+              </ul>
+            </div>
+          </article>
+          <article class="page-card reveal" style="--i: 3">
+            <div class="page-num">04</div>
+            <figure class="page-screen">
+              <img src="assets/screens/04-inicio.png" alt="Tela Inicial do JACI" loading="lazy" width="280" height="560" />
+            </figure>
+            <div class="page-info">
+              <h3>Início</h3>
+              <p>Menu principal com acesso rápido a todas as funções de segurança e apoio.</p>
+              <ul class="page-features">
+                <li>SOS, Guardiões, Comunidade</li>
+                <li>Diário Seguro e Direitos</li>
+                <li>Central 180 integrada</li>
+              </ul>
+            </div>
+          </article>
+          <article class="page-card reveal" style="--i: 4">
+            <div class="page-num">05</div>
+            <figure class="page-screen">
+              <img src="assets/screens/05-sos.png" alt="Tela SOS do JACI" loading="lazy" width="280" height="560" />
+            </figure>
+            <div class="page-info">
+              <h3>SOS Emergência</h3>
+              <p>Botão de ajuda que alerta seus contatos ao segurar por 2 segundos.</p>
+              <ul class="page-features">
+                <li>Botão "Ajuda" central</li>
+                <li>Ligar 180, delegacias, chat</li>
+                <li>Alerta de emergência 190/180</li>
+              </ul>
+            </div>
+          </article>
+          <article class="page-card reveal" style="--i: 5">
+            <div class="page-num">06</div>
+            <figure class="page-screen">
+              <img src="assets/screens/06-guardioes.png" alt="Tela Guardiões do JACI" loading="lazy" width="280" height="560" />
+            </figure>
+            <div class="page-info">
+              <h3>Guardiões</h3>
+              <p>Lista de pessoas de confiança que podem ser alertadas em situações de risco.</p>
+              <ul class="page-features">
+                <li>Contatos cadastrados</li>
+                <li>Ligar ou remover contato</li>
+                <li>Adicionar guardião</li>
+              </ul>
+            </div>
+          </article>
+          <article class="page-card reveal" style="--i: 6">
+            <div class="page-num">07</div>
+            <figure class="page-screen">
+              <img src="assets/screens/07-adicionar-guardiao.png" alt="Tela Adicionar Guardião do JACI" loading="lazy" width="280" height="560" />
+            </figure>
+            <div class="page-info">
+              <h3>Adicionar Guardião</h3>
+              <p>Cadastre contatos de confiança com nome, telefone e relação.</p>
+              <ul class="page-features">
+                <li>Nome e WhatsApp</li>
+                <li>Relação (mãe, amiga, etc.)</li>
+                <li>Observações opcionais</li>
+              </ul>
+            </div>
+          </article>
+          <article class="page-card reveal" style="--i: 7">
+            <div class="page-num">08</div>
+            <figure class="page-screen">
+              <img src="assets/screens/08-enviar-localizacao.png" alt="Tela Enviar Localização do JACI" loading="lazy" width="280" height="560" />
+            </figure>
+            <div class="page-info">
+              <h3>Enviar Localização</h3>
+              <p>Compartilhe sua posição em tempo real com alguém de confiança.</p>
+              <ul class="page-features">
+                <li>Compartilhar localização</li>
+                <li>Envio apenas para quem você escolher</li>
+                <li>Privacidade garantida</li>
+              </ul>
+            </div>
+          </article>
+          <article class="page-card reveal" style="--i: 8">
+            <div class="page-num">09</div>
+            <figure class="page-screen">
+              <img src="assets/screens/09-comunidade.png" alt="Tela Comunidade do JACI" loading="lazy" width="280" height="560" />
+            </figure>
+            <div class="page-info">
+              <h3>Comunidade</h3>
+              <p>Histórias e apoio anônimo entre mulheres, com busca e filtros por tema.</p>
+              <ul class="page-features">
+                <li>Posts anônimos</li>
+                <li>Filtros: Apoio, Superação, Dicas</li>
+                <li>Curtidas e comentários</li>
+              </ul>
+            </div>
+          </article>
+          <article class="page-card reveal" style="--i: 9">
+            <div class="page-num">10</div>
+            <figure class="page-screen">
+              <img src="assets/screens/10-diario-seguro.png" alt="Tela Diário Seguro do JACI" loading="lazy" width="280" height="560" />
+            </figure>
+            <div class="page-info">
+              <h3>Diário Seguro</h3>
+              <p>Registre notas, áudios e fotos de forma privada e protegida.</p>
+              <ul class="page-features">
+                <li>Nova entrada de texto</li>
+                <li>Gravar áudio e tirar foto</li>
+                <li>Entradas recentes</li>
+              </ul>
+            </div>
+          </article>
+          <article class="page-card reveal" style="--i: 10">
+            <div class="page-num">11</div>
+            <figure class="page-screen">
+              <img src="assets/screens/11-acesso-diario.png" alt="Tela de Acesso ao Diário Seguro do JACI" loading="lazy" width="280" height="560" />
+            </figure>
+            <div class="page-info">
+              <h3>Acesso ao Diário</h3>
+              <p>Teclado PIN para desbloquear o Diário Seguro com total privacidade.</p>
+              <ul class="page-features">
+                <li>PIN de 4 dígitos</li>
+                <li>Teclado numérico</li>
+                <li>Proteção de conteúdo</li>
+              </ul>
+            </div>
+          </article>
+          <article class="page-card reveal" style="--i: 11">
+            <div class="page-num">12</div>
+            <figure class="page-screen">
+              <img src="assets/screens/12-guia-direitos.png" alt="Tela Guia de Direitos do JACI" loading="lazy" width="280" height="560" />
+            </figure>
+            <div class="page-info">
+              <h3>Guia de Direitos</h3>
+              <p>Informações sobre legislação, proteção e como agir em situações de violência.</p>
+              <ul class="page-features">
+                <li>Lei Maria da Penha</li>
+                <li>Medida protetiva de urgência</li>
+                <li>Como registrar B.O.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="page-card reveal" style="--i: 12">
+            <div class="page-num">13</div>
+            <figure class="page-screen">
+              <img src="assets/screens/13-configuracoes.png" alt="Tela Configurações do JACI" loading="lazy" width="280" height="560" />
+            </figure>
+            <div class="page-info">
+              <h3>Configurações</h3>
+              <p>Personalize aparência, privacidade e segurança da sua experiência no app.</p>
+              <ul class="page-features">
+                <li>Modo escuro</li>
+                <li>Modo camuflagem (calculadora)</li>
+                <li>Contatos de emergência</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section recursos" id="recursos" data-scroll-section>
+      <div class="section-line"></div>
+      <div class="container">
+        <div class="recursos-grid">
+          <div class="recursos-visual reveal reveal-left">
+            <div class="feature-icons-grid">
+              <div class="feature-icon-box">🔒</div>
+              <div class="feature-icon-box">💬</div>
+              <div class="feature-icon-box">🌙</div>
+              <div class="feature-icon-box">✨</div>
+            </div>
+          </div>
+          <div class="recursos-content">
+            <span class="section-tag reveal">Recursos principais</span>
+            <h2 class="reveal">Tecnologia suave,<br /><em>proteção firme</em></h2>
+            <ul class="feature-list">
+              <li class="feature-item reveal" style="--i: 0">
+                <span class="fi-icon">🛡️</span>
+                <div>
+                  <strong>Modo Camuflagem</strong>
+                  <p>O ícone do app aparece como calculadora — proteção discreta para quem observa.</p>
+                </div>
+              </li>
+              <li class="feature-item reveal" style="--i: 1">
+                <span class="fi-icon">🔔</span>
+                <div>
+                  <strong>Alertas inteligentes</strong>
+                  <p>Notificações de áreas de risco baseadas em relatos da comunidade e dados locais.</p>
+                </div>
+              </li>
+              <li class="feature-item reveal" style="--i: 2">
+                <span class="fi-icon">🎙️</span>
+                <div>
+                  <strong>Gravação de evidências</strong>
+                  <p>Áudio e vídeo automáticos em situações de emergência, armazenados com segurança.</p>
+                </div>
+              </li>
+              <li class="feature-item reveal" style="--i: 3">
+                <span class="fi-icon">🌐</span>
+                <div>
+                  <strong>Funciona offline</strong>
+                  <p>Recursos essenciais disponíveis mesmo sem internet — porque o perigo não espera sinal.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section como-funciona" id="como-funciona" data-scroll-section>
+      <div class="section-line"></div>
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">Simples e poderoso</span>
+          <h2>Como o JACI <em>funciona</em></h2>
+        </div>
+        <div class="steps">
+          <div class="step reveal reveal-left" style="--i: 0">
+            <div class="step-circle">1</div>
+            <h3>Baixe e configure</h3>
+            <p>Cadastre-se, adicione contatos de confiança e personalize seus atalhos de emergência.</p>
+          </div>
+          <div class="step-line scroll-draw"></div>
+          <div class="step reveal reveal-scale" style="--i: 1">
+            <div class="step-circle">2</div>
+            <h3>Use no dia a dia</h3>
+            <p>Compartilhe localização, consulte rotas seguras e mantenha-se conectada à comunidade.</p>
+          </div>
+          <div class="step-line scroll-draw"></div>
+          <div class="step reveal reveal-right" style="--i: 2">
+            <div class="step-circle">3</div>
+            <h3>Acione quando precisar</h3>
+            <p>Um toque, um gesto ou um shake — e sua rede de proteção é alertada instantaneamente.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta" data-scroll-section>
+      <div class="section-line"></div>
+      <div class="container">
+        <div class="cta-box reveal">
+          <div class="cta-glow"></div>
+          <h2>Pronta para se sentir <em>mais segura</em>?</h2>
+          <p>Acesse o projeto completo e descubra como o JACI está sendo construído para transformar a segurança de mulheres em todo o Brasil.</p>
+          <div class="cta-actions">
+            <a href="https://seu-site-principal.com" class="btn btn-primary btn-lg" target="_blank" rel="noopener">
+              Baixe já o app
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
+            </a>
+            <a href="#inicio" class="btn btn-ghost">Voltar ao topo</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-icon">✦</span>
+        <span>JACI</span>
+        <p>Proteção que abraça · Feito com 💜 para mulheres</p>
+      </div>
+      <div class="footer-links">
+        <a href="#sobre">Sobre</a>
+        <a href="#paginas">Páginas</a>
+        <a href="#recursos">Recursos</a>
+        <a href="https://seu-site-principal.com" class="btn-nav" target="_blank" rel="noopener">Baixar o app</a>
+      </div>
+      <p class="footer-copy">&copy; 2026 JACI. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="jaci.js"></script>
+</body>
+</html>

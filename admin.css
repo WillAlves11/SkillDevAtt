@@ -1,0 +1,137 @@
+/* admin.css */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body { 
+    background: #0a0f2c; 
+    color: white; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    min-height: 100vh; 
+    margin: 0; 
+}
+
+/* --- TELA DE LOGIN (ÁREA RESTRITA) --- */
+.login-card { 
+    background: #121842; 
+    padding: 50px 40px; /* Aumentei o preenchimento interno */
+    border-radius: 20px; 
+    border: 1px solid #5b7cff; 
+    text-align: center; 
+    width: 100%; 
+    max-width: 380px; 
+    box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+}
+
+.login-card h2 {
+    color: #fff;
+    margin-bottom: 35px; /* DISTÂNCIA ENTRE O TÍTULO E O INPUT */
+    font-size: 24px;
+    letter-spacing: 1px;
+}
+
+.login-card input[type="password"] { 
+    width: 100%; 
+    padding: 15px 20px; 
+    margin-bottom: 20px; /* DISTÂNCIA ENTRE O INPUT E O BOTÃO */
+    border-radius: 30px; 
+    border: 2px solid rgba(255,255,255,0.1); 
+    background: rgba(0,0,0,0.2);
+    color: white;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.login-card input[type="password"]:focus {
+    border-color: #5b7cff;
+}
+
+.login-card button { 
+    width: 100%; 
+    padding: 15px 20px; 
+    border-radius: 30px; 
+    background: linear-gradient(90deg, #5b7cff, #d456ff); 
+    color: white; 
+    border: none; 
+    cursor: pointer; 
+    font-weight: 700;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.login-card button:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.1);
+}
+
+.erro {
+    color: #ff4d4d;
+    font-size: 14px;
+    margin-bottom: 15px;
+    display: block;
+}
+
+
+.container-admin {
+    width: 95%;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+.card-tabela {
+    background: rgba(18, 24, 66, 0.8);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 30px;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+th, td { padding: 15px; text-align: left; border-bottom: 1px solid rgba(255,255,255,0.1); }
+th { background: #1a2254; color: #d456ff; text-transform: uppercase; font-size: 12px; }
+
+.btn-sair {
+    background: #ff4d4d;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    float: right;
+    font-weight: bold;
+}
+
+.btn-exportar {
+    background: #1D6F42; 
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-right: 10px;
+    font-size: 14px;
+}
+
+.tag-status {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.status-alerta { background: #ff9800; color: white; }
+.status-ok { background: #25D366; color: white; }
+
+.btn-acao {
+    background: #5b7cff;
+    color: white;
+    padding: 5px 10px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 12px;
+}
